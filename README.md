@@ -2,11 +2,11 @@
 
 A simple project to practise collaborating on GitHub.
 
-## Feautres
+## Features
 
 - Easy to read
 - Easy to contribute
-- Welcoming to beginers
+- Welcoming to beginners
 
 ## Getting Started
 
@@ -18,7 +18,7 @@ git clone https://github.com/Surgeon-Liu/my-first-project.git
 
 ## Contributing
 
-Pull requests are welcome. Please open an issue first to discus what you would like to change.
+Pull requests are welcome. Please open an issue first to discuss what you would like to change.
 
 ## Licence
 
